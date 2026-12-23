@@ -80,10 +80,10 @@ export default function OverrideModal({ isOpen, onClose, onConfirm, aiRec, human
         )}
 
         <div style={css.row}>
-          <button onClick={onClose} className="btn-ghost">
+          <button onClick={onClose} className="btn-ghost btn-sm">
             Huỷ
           </button>
-          <button onClick={confirm} disabled={!valid} className="btn-primary" style={{ cursor: valid?'pointer':'not-allowed', background: valid?'var(--ink)':'var(--mute)', borderColor: valid?'var(--ink)':'var(--mute)' }}>
+          <button onClick={confirm} disabled={!valid} className="btn-primary btn-sm" style={{ cursor: valid?'pointer':'not-allowed', background: valid?'var(--ink)':'var(--mute)', borderColor: valid?'var(--ink)':'var(--mute)' }}>
             Xác nhận
           </button>
         </div>

@@ -130,7 +130,7 @@ export default function BatchQueuePage() {
                       <tr style={{ background: isS ? 'var(--canvas-2)' : 'transparent', cursor: 'pointer' }}
                         onClick={()=>setExp(e=>e===item.id?null:item.id)}>
                         <td onClick={e=>{e.stopPropagation();toggleSel(item.id);}} style={{ textAlign: 'center' }}>
-                          <input type="checkbox" checked={isS} onChange={()=>toggleSel(item.id)} disabled={!isS && sel.size>=MAX}
+                          <input type="checkbox" checked={isS} onClick={e=>e.stopPropagation()} onChange={()=>toggleSel(item.id)} disabled={!isS && sel.size>=MAX}
                             style={{ accentColor: 'var(--ink)', width: 14, height: 14, cursor: 'pointer' }} />
                         </td>
                         <td>
